@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cefc673030fdee443b062ff676d52d2b, type: 3}
+  m_Name: Players_Cervantes
+  m_EditorClassIdentifier: 
+  objectPrefab: {fileID: 4333313068869569986, guid: 1bfe2d5b919236e48a47cc2cf3a2871a, type: 3}
+  objectSprite: {fileID: -785781812563559968, guid: dee482cac1fb1d144a991da25cbd0993, type: 3}
+  objectName: Cervantes
+  isPlayer: 1
